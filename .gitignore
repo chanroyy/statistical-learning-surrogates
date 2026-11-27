@@ -1,0 +1,21 @@
+# Generated MATLAB data files
+*.mat
+
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.mex*
+*.slxc
+slprj/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# MATLAB crash reports
+matlab_crash_dump.*
